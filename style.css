@@ -11,7 +11,14 @@ body {
     background-color: var(--azul-royal);
     color: var(--off-white);
     font-family: 'Inter', sans-serif;
+    line-height: 1.6;
     overflow-x: hidden;
+}
+
+h1 {
+    font-family: 'Love Light', cursive;
+    font-weight: 400; /* Esta fonte só possui o peso 400 */
+    font-size: 4rem;
 }
 
 #loader {

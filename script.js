@@ -99,7 +99,7 @@ function openPage(id) {
     const body = document.getElementById('overlay-body');
 
     body.innerHTML = `
-        <h1 style="font-size: 3rem; color: var(--dourado); font-weight: 200;">${data.title}</h1>
+        <h1 style="font-size: 7rem; color: var(--dourado); font-weight: 300;">${data.title}</h1>
         <img src="${data.img}" style="width: 100%; border: 1px solid var(--dourado); margin: 40px 0;">
         <p style="font-size: 1.2rem; line-height: 1.8;">${data.text}</p>
         <hr style="margin: 40px 0; border: 0.5px solid var(--dourado); opacity: 0.3;">
